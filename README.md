@@ -22,6 +22,16 @@ Inference-time guidance for frozen flow-matching models that separates target ce
 
 [Code and manuscript](https://github.com/Henry1145141919810/Batch-Dispersion-Guidance-in-Flow-Matching)
 
+## Upcoming research
+
+### [SOS — Guidance for Discrete Flow Maps](projects/sos/README.md)
+
+**Coming soon** · Reward-guided generation for few-step discrete generative models.
+
+### [Rethinking Fourier Features](projects/rethinking-fourier-features/README.md)
+
+**Coming soon** · Fourier-feature representations and optimization in scientific machine learning.
+
 ## Research interests
 
 - Generative modeling, flow matching, and reward-guided generation
